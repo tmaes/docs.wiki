@@ -12,3 +12,4 @@
 
 * [Git Style Guide](https://github.com/agis-/git-style-guide)
 * [How to Write a Git Commit Message](http://chris.beams.io/posts/git-commit/)
+* [5 Useful Tips For A Better Commit Message](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message)
