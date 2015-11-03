@@ -11,3 +11,4 @@
 ## Git
 
 * [Git Style Guide](https://github.com/agis-/git-style-guide)
+* [How to Write a Git Commit Message](http://chris.beams.io/posts/git-commit/)
