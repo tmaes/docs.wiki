@@ -7,3 +7,7 @@
 * [NYTimes Objective-C Style Guide](https://github.com/NYTimes/objective-c-style-guide)
 * [Macoscope Objective-C Style Guide](https://github.com/macoscope/objc-style-guide)
 * [Google Objective-C Style Guide](https://google.github.io/styleguide/objcguide.xml)
+
+## Git
+
+* [Git Style Guide](https://github.com/agis-/git-style-guide)
